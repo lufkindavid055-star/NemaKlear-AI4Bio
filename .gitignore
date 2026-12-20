@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary / raw downloaded archives
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Exclude bulky AlphaFold Server raw intermediates (keep all 35 model_*.cif & summary_confidences_*.json!)
+cofold_outputs/*/msas/
+cofold_outputs/*/templates/
+cofold_outputs/*/*_full_data_*.json
+
+# Keep all 50 Chai-1 ternary .cif, scores.*.npz, and compact .pqt MSAs (~15 MB total)
+# Local model cache if downloaded into repo
+huggingface_cache/
+.cache/

@@ -1,0 +1,205 @@
+{
+  "GPR2": {
+    "accession": "G1X9E2",
+    "organism": "Arthrobotrys oligospora (strain ATCC 24927 / CBS 115.81 / DSM 1491)",
+    "length": 406,
+    "sequence": "MTQLPYLLDRRGGALAAPATAWGDMMLNRALFSVALLSSVGSAWVVLSYACIKELRSYRHQLILGLAISDLLMSLNFMFSAGWNVAGGDLALEESRTACSVNGFLTQVFVVQTDWWILVIAIATYIILGNFKTQSQFIQTHVWIPWVGPWVLSIIIAAICHGVLGYGYIGGWCWLTSDLMRLLINFIPRWLIVIAIALIYIRLYMIVRKARKWDIEGVSPDPGDDMADTSVILMSVGKKDRERQGSGVLVSRDVSVSFGRKGSTAPTFVTMVTTSGAGDSREAISSCSAREEGSRARTVNVNSSRSLSLGMRQPLNAAQLKRIAKKMMVYPVAYAIIWACPTAIRIYQGTTGSRAPLWITIVDKSCIVIQGLVDAVVYGLNERAWQGWRDHIRRIIYKNEGGRIIG",
+    "domains": [
+      {
+        "type": "Topological domain",
+        "start": 1,
+        "end": 29,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 30,
+        "end": 50,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 51,
+        "end": 61,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 62,
+        "end": 82,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 83,
+        "end": 107,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 108,
+        "end": 128,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 129,
+        "end": 143,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 144,
+        "end": 164,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 165,
+        "end": 185,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 186,
+        "end": 206,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 207,
+        "end": 326,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 327,
+        "end": 347,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 348,
+        "end": 356,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 357,
+        "end": 377,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 378,
+        "end": 406,
+        "description": "Cytoplasmic"
+      }
+    ]
+  },
+  "GPR3": {
+    "accession": "G1XJN1",
+    "organism": "Arthrobotrys oligospora (strain ATCC 24927 / CBS 115.81 / DSM 1491)",
+    "length": 401,
+    "sequence": "MQPFGDAWSQRHLAGVVLAGSVLSIVGSLYMILGFFFLRECRSFRHKLILGLAVSDLLLALNFFIPSLSMVTGREISSPWNEGFCSANGFLMQLFFAQIDVWQISIALITLLMLSGPSMVLKWIRENVWAVWLFPWLVSLIAAFFAFGFWDYANVGGFCWLGSRNIRLYFNYIPRWIIILVCLVIYIAVYRLILHARRRANIQKTYRGRASDRAPPQPVTTTAPATNPESEKVNPDEISSGNGSSSLDTSRSGSSTGFTQTVHDPAVAGQIQTAAERAQEEAEQQKQVRKIAIQMISYPLAYAVLWAIPTIVMIIQVARGGEGVSIHVEGLAKMLLVFNGFVDAHVYGFNERTAMGWRQRIRPAAQEDDEEAAGTSGGVHEVVSRPEPTLKNPNVWQQNMV",
+    "domains": [
+      {
+        "type": "Topological domain",
+        "start": 1,
+        "end": 16,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 17,
+        "end": 37,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 38,
+        "end": 47,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 48,
+        "end": 68,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 69,
+        "end": 93,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 94,
+        "end": 114,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 115,
+        "end": 128,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 129,
+        "end": 149,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 150,
+        "end": 175,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 176,
+        "end": 196,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 197,
+        "end": 294,
+        "description": "Cytoplasmic"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 295,
+        "end": 315,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 316,
+        "end": 321,
+        "description": "Extracellular"
+      },
+      {
+        "type": "Transmembrane",
+        "start": 322,
+        "end": 342,
+        "description": "Helical"
+      },
+      {
+        "type": "Topological domain",
+        "start": 343,
+        "end": 401,
+        "description": "Cytoplasmic"
+      }
+    ]
+  },
+  "GPA1": {
+    "accession": "P08539",
+    "organism": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+    "length": 472,
+    "sequence": "MGCTVSTQTIGDESDPFLQNKRANDVIEQSLQLEKQRDKNEIKLLLLGAGESGKSTVLKQLKLLHQGGFSHQERLQYAQVIWADAIQSMKILIIQARKLGIQLDCDDPINNKDLFACKRILLKAKALDYINASVAGGSDFLNDYVLKYSERYETRRRVQSTGRAKAAFDEDGNISNVKSDTDRDAETVTQNEDADRNNSSRINLQDICKDLNQEGDDQMFVRKTSREIQGQNRRNLIHEDIAKAIKQLWNNDKGIKQCFARSNEFQLEGSAAYYFDNIEKFASPNYVCTDEDILKGRIKTTGITETEFNIGSSKFKVLDAGGQRSERKKWIHCFEGITAVLFVLAMSEYDQMLFEDERVNRMHESIMLFDTLLNSKWFKDTPFILFLNKIDLFEEKVKSMPIRKYFPDYQGRVGDAEAGLKYFEKIFLSLNKTNKPIYVKRTCATDTQTMKFVLSAVTDLIIQQNLKKIGII",
+    "domains": []
+  }
+}

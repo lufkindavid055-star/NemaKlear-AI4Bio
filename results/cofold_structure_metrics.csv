@@ -1,0 +1,36 @@
+Variant_Key,Variant,Role,ESM2_LLR,Model,Structure,ipTM,pTM,pTM_GPR2,pTM_Gpa1,Ranking_Score,PAE_AB_Min_A,GPR2_Mean_pLDDT,TM_Core_pLDDT,TM7_pLDDT,Pos368_pLDDT,Gpa1_Mean_pLDDT,TM3_TM6_IC_Dist_A,D70_Pos368_CA_A,D70_Pos368_MinHeavy_A,K364_Pos368_MinHeavy_A,R189_W338_CA_A,Gpa1_IC_Dist_A,Gpa1_EC_Dist_A
+ai_double1_n84v_i369l,AI_N84V+I369L,AI Epistasis-Safe Double #1,2.07,0,fold_nku_ai4bio_ai_double1_n84v_i369l_gpa1_alpha5_model_0,0.24,0.62,0.64,0.29,0.46,17.1,66.95,86.25,85.49,89.69,55.31,12.24,9.27,6.69,3.1,8.58,47.78,24.43
+ai_double1_n84v_i369l,AI_N84V+I369L,AI Epistasis-Safe Double #1,2.07,1,fold_nku_ai4bio_ai_double1_n84v_i369l_gpa1_alpha5_model_1,0.17,0.6,0.62,0.3,0.43,20.92,66.72,86.76,85.53,90.09,57.2,12.05,9.3,6.64,3.02,8.58,13.23,39.06
+ai_double1_n84v_i369l,AI_N84V+I369L,AI Epistasis-Safe Double #1,2.07,2,fold_nku_ai4bio_ai_double1_n84v_i369l_gpa1_alpha5_model_2,0.17,0.61,0.64,0.31,0.4,20.69,67.0,86.8,85.54,89.69,53.08,12.07,9.31,6.7,3.04,8.63,41.76,22.02
+ai_double1_n84v_i369l,AI_N84V+I369L,AI Epistasis-Safe Double #1,2.07,3,fold_nku_ai4bio_ai_double1_n84v_i369l_gpa1_alpha5_model_3,0.12,0.6,0.63,0.28,0.38,23.4,66.57,86.74,85.88,90.19,53.14,12.36,9.29,6.71,3.1,8.75,13.23,38.43
+ai_double1_n84v_i369l,AI_N84V+I369L,AI Epistasis-Safe Double #1,2.07,4,fold_nku_ai4bio_ai_double1_n84v_i369l_gpa1_alpha5_model_4,0.12,0.59,0.62,0.3,0.36,21.14,65.0,84.07,82.21,86.39,51.11,12.23,9.38,6.8,3.07,8.66,47.64,23.55
+ai_double2_n84v_s365c,AI_N84V+S365C,AI Epistasis-Safe Double #2,0.61,0,fold_nku_ai4bio_ai_double2_n84v_s365c_gpa1_alpha5_model_0,0.17,0.61,0.63,0.3,0.39,19.79,66.18,84.46,83.39,87.73,51.69,11.83,9.38,6.72,3.04,8.7,40.06,21.68
+ai_double2_n84v_s365c,AI_N84V+S365C,AI Epistasis-Safe Double #2,0.61,1,fold_nku_ai4bio_ai_double2_n84v_s365c_gpa1_alpha5_model_1,0.15,0.61,0.63,0.25,0.38,20.87,65.94,84.09,82.66,87.03,49.8,11.77,9.36,6.75,3.03,8.64,39.64,21.79
+ai_double2_n84v_s365c,AI_N84V+S365C,AI Epistasis-Safe Double #2,0.61,2,fold_nku_ai4bio_ai_double2_n84v_s365c_gpa1_alpha5_model_2,0.14,0.6,0.63,0.29,0.36,21.16,65.7,83.74,82.38,86.63,50.93,11.53,9.28,6.67,3.01,8.78,37.85,22.75
+ai_double2_n84v_s365c,AI_N84V+S365C,AI Epistasis-Safe Double #2,0.61,3,fold_nku_ai4bio_ai_double2_n84v_s365c_gpa1_alpha5_model_3,0.11,0.6,0.62,0.24,0.36,23.89,64.69,83.14,80.83,84.83,44.85,11.35,9.19,6.59,3.0,8.71,28.31,20.89
+ai_double2_n84v_s365c,AI_N84V+S365C,AI Epistasis-Safe Double #2,0.61,4,fold_nku_ai4bio_ai_double2_n84v_s365c_gpa1_alpha5_model_4,0.12,0.6,0.62,0.25,0.36,21.41,64.71,82.7,80.71,84.83,46.46,11.78,9.31,6.69,3.1,8.8,26.6,18.51
+ai_v368t,AI_V368T,AI TM7 Folding-Safe Rescue,-1.3,0,fold_nku_ai4bio_ai_v368t_gpa1_alpha5_model_0,0.15,0.6,0.62,0.29,0.41,19.66,65.29,84.55,83.49,87.07,50.58,11.97,9.34,6.67,2.82,8.9,43.91,24.98
+ai_v368t,AI_V368T,AI TM7 Folding-Safe Rescue,-1.3,1,fold_nku_ai4bio_ai_v368t_gpa1_alpha5_model_1,0.19,0.61,0.64,0.24,0.41,18.6,66.36,85.6,84.9,88.07,50.46,11.41,9.3,6.62,2.82,8.75,39.65,22.16
+ai_v368t,AI_V368T,AI TM7 Folding-Safe Rescue,-1.3,2,fold_nku_ai4bio_ai_v368t_gpa1_alpha5_model_2,0.14,0.6,0.62,0.26,0.4,20.49,65.28,84.63,83.4,86.87,49.13,11.81,9.26,6.57,2.77,8.75,37.83,22.89
+ai_v368t,AI_V368T,AI TM7 Folding-Safe Rescue,-1.3,3,fold_nku_ai4bio_ai_v368t_gpa1_alpha5_model_3,0.11,0.59,0.62,0.27,0.37,22.81,64.63,83.91,82.51,86.27,48.21,11.56,9.16,6.56,2.88,8.72,20.79,27.26
+ai_v368t,AI_V368T,AI TM7 Folding-Safe Rescue,-1.3,4,fold_nku_ai4bio_ai_v368t_gpa1_alpha5_model_4,0.11,0.6,0.63,0.28,0.37,22.33,65.4,84.28,83.14,86.07,48.53,11.57,9.24,6.6,2.81,8.79,42.12,26.36
+n84v,N84V,2026 Ch-18 Candidate,0.09,0,fold_nku_ai4bio_n84v_gpa1_alpha5_model_0,0.16,0.61,0.64,0.28,0.39,19.28,66.83,84.64,82.78,87.73,48.96,11.31,9.08,6.38,3.11,8.8,40.49,22.05
+n84v,N84V,2026 Ch-18 Candidate,0.09,1,fold_nku_ai4bio_n84v_gpa1_alpha5_model_1,0.13,0.6,0.63,0.22,0.36,20.83,66.19,83.78,81.61,86.23,45.96,11.34,9.06,6.38,3.11,8.91,42.11,23.98
+n84v,N84V,2026 Ch-18 Candidate,0.09,2,fold_nku_ai4bio_n84v_gpa1_alpha5_model_2,0.13,0.61,0.64,0.26,0.35,20.72,66.54,84.06,82.14,87.13,45.41,11.09,8.98,6.32,3.08,8.65,35.59,21.85
+n84v,N84V,2026 Ch-18 Candidate,0.09,3,fold_nku_ai4bio_n84v_gpa1_alpha5_model_3,0.13,0.6,0.63,0.28,0.35,20.16,66.12,83.62,81.61,86.53,47.01,11.32,8.99,6.33,3.12,8.82,44.63,22.92
+n84v,N84V,2026 Ch-18 Candidate,0.09,4,fold_nku_ai4bio_n84v_gpa1_alpha5_model_4,0.11,0.6,0.63,0.23,0.33,23.81,65.98,83.25,80.42,85.93,44.13,11.34,9.11,6.42,3.08,8.86,19.12,25.44
+n84v_v110c,N84V+V110C,2026 Reversed Double,-6.97,0,fold_nku_ai4bio_n84v_v110c_gpa1_alpha5_model_0,0.13,0.59,0.61,0.23,0.38,21.31,63.33,80.75,76.63,81.11,42.93,11.07,9.01,6.31,3.11,8.75,20.21,22.37
+n84v_v110c,N84V+V110C,2026 Reversed Double,-6.97,1,fold_nku_ai4bio_n84v_v110c_gpa1_alpha5_model_1,0.13,0.58,0.61,0.23,0.38,19.67,63.37,80.81,76.85,81.11,43.53,10.96,8.95,6.3,3.09,8.53,41.18,24.0
+n84v_v110c,N84V+V110C,2026 Reversed Double,-6.97,2,fold_nku_ai4bio_n84v_v110c_gpa1_alpha5_model_2,0.12,0.57,0.6,0.27,0.38,19.28,61.9,78.97,72.82,76.91,42.97,10.84,9.03,6.39,3.1,8.78,20.03,25.91
+n84v_v110c,N84V+V110C,2026 Reversed Double,-6.97,3,fold_nku_ai4bio_n84v_v110c_gpa1_alpha5_model_3,0.13,0.59,0.61,0.18,0.37,19.01,63.72,80.77,76.59,81.61,42.07,10.89,9.11,6.34,3.05,8.56,17.25,24.53
+n84v_v110c,N84V+V110C,2026 Reversed Double,-6.97,4,fold_nku_ai4bio_n84v_v110c_gpa1_alpha5_model_4,0.12,0.57,0.59,0.2,0.34,20.01,61.45,78.0,71.75,75.51,39.34,11.2,9.12,6.47,3.06,8.77,26.5,23.99
+v368r,V368R,2026 Ch-3 Candidate,-9.82,0,fold_nku_ai4bio_v368r_gpa1_alpha5_model_0,0.19,0.6,0.62,0.24,0.41,17.0,64.93,81.42,76.61,75.87,47.09,10.08,8.98,6.56,3.34,11.38,31.15,13.33
+v368r,V368R,2026 Ch-3 Candidate,-9.82,1,fold_nku_ai4bio_v368r_gpa1_alpha5_model_1,0.16,0.59,0.62,0.22,0.4,16.69,64.56,80.87,75.92,75.17,44.77,10.58,9.1,6.64,3.42,11.55,36.49,14.05
+v368r,V368R,2026 Ch-3 Candidate,-9.82,2,fold_nku_ai4bio_v368r_gpa1_alpha5_model_2,0.18,0.6,0.63,0.16,0.39,16.58,65.5,82.0,78.38,78.07,42.07,10.43,8.98,6.6,3.42,9.72,35.1,17.28
+v368r,V368R,2026 Ch-3 Candidate,-9.82,3,fold_nku_ai4bio_v368r_gpa1_alpha5_model_3,0.16,0.58,0.6,0.24,0.37,18.66,63.58,79.79,73.58,72.37,42.55,10.62,8.78,6.48,3.36,8.47,35.19,21.24
+v368r,V368R,2026 Ch-3 Candidate,-9.82,4,fold_nku_ai4bio_v368r_gpa1_alpha5_model_4,0.12,0.58,0.6,0.19,0.34,20.52,62.78,79.06,71.48,70.27,38.28,10.74,8.97,6.7,3.38,8.76,19.22,24.95
+wt,WT,2026 Wild-Type Reference,0.0,0,fold_nku_ai4bio_wt_gpa1_alpha5_model_0,0.14,0.62,0.64,0.28,0.4,19.77,67.47,85.25,84.86,88.63,44.97,11.2,9.15,6.56,3.11,8.76,38.66,22.37
+wt,WT,2026 Wild-Type Reference,0.0,1,fold_nku_ai4bio_wt_gpa1_alpha5_model_1,0.13,0.61,0.64,0.26,0.39,20.57,67.52,85.22,85.14,88.33,43.19,11.12,9.03,6.43,3.11,8.65,33.72,22.93
+wt,WT,2026 Wild-Type Reference,0.0,2,fold_nku_ai4bio_wt_gpa1_alpha5_model_2,0.14,0.61,0.63,0.23,0.38,18.88,67.12,84.73,84.4,88.03,43.0,10.96,9.09,6.5,3.09,8.73,33.54,21.24
+wt,WT,2026 Wild-Type Reference,0.0,3,fold_nku_ai4bio_wt_gpa1_alpha5_model_3,0.14,0.61,0.64,0.25,0.36,20.44,67.56,85.01,84.59,88.03,44.27,10.68,8.95,6.43,3.12,8.73,35.47,23.71
+wt,WT,2026 Wild-Type Reference,0.0,4,fold_nku_ai4bio_wt_gpa1_alpha5_model_4,0.11,0.61,0.63,0.23,0.34,20.85,66.64,84.06,83.42,86.93,40.18,10.96,8.97,6.4,3.11,8.75,27.05,22.23

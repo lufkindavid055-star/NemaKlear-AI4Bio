@@ -1,0 +1,8 @@
+Variant,Mutations,Role,Length
+WT,WT,2026 Wild-Type Reference,406
+N84V,N84V,2026 Ch-18 Candidate (MD-supported R189 anchor),406
+V368R,V368R,"2026 Ch-3 Candidate (TM7 charge burden, unresolved MD)",406
+N84V_V110C,N84V+V110C,2026 Reversed Double Mutant (Negative Vina Synergy),406
+AI_V368T,V368T,AI-Nominated Folding-Safe TM7 Substitution (LLR=-1.30),406
+AI_Double1_N84V_I369L,N84V+I369L,"AI Epistasis-Screened Double Mutant (Joint LLR=+2.07, Epi=-0.02)",406
+AI_Double2_N84V_S365C,N84V+S365C,"AI Epistasis-Screened Double Mutant (Joint LLR=+0.61, Epi=-0.01)",406

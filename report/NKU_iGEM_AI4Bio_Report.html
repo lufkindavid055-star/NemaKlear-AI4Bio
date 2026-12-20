@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>NKU-China iGEM 2027 干实验申请作品｜AI4Bio GPCR 理性进化闭环</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm 13mm 10mm 13mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+    color: #0f172a;
+    line-height: 1.48;
+    font-size: 9.15pt;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+  .page {
+    height: 275mm;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child {
+    page-break-after: auto;
+  }
+
+  /* Header Banner */
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #0f766e 100%);
+    color: #fff;
+    padding: 15px 20px 13px 20px;
+    border-radius: 10px;
+    margin-bottom: 11px;
+  }
+  .hero code {
+    background: rgba(255,255,255,0.18);
+    color: #f8fafc;
+    padding: 1px 5px;
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 7px;
+  }
+  .hero h1 {
+    margin: 0 0 6px 0;
+    font-size: 16.5pt;
+    line-height: 1.28;
+    font-weight: 800;
+  }
+  .hero .subtitle {
+    margin: 0;
+    font-size: 9.4pt;
+    color: #dbeafe;
+    line-height: 1.45;
+  }
+  .hero-meta {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255,255,255,0.22);
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.3pt;
+    color: #e2e8f0;
+  }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+    margin-bottom: 13px;
+  }
+  .kpi {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 3px solid #1d4ed8;
+    border-radius: 7px;
+    padding: 8px 10px;
+  }
+  .kpi.green { border-top-color: #15803d; }
+  .kpi.teal  { border-top-color: #0f766e; }
+  .kpi.amber { border-top-color: #d97706; }
+  .kpi .val {
+    font-size: 13.5pt;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.15;
+  }
+  .kpi .lbl {
+    font-size: 7.7pt;
+    color: #475569;
+    margin-top: 3px;
+    line-height: 1.3;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 11.6pt;
+    font-weight: 800;
+    color: #0f172a;
+    border-left: 4px solid #1d4ed8;
+    padding-left: 8px;
+    margin: 12px 0 7px 0;
+    line-height: 1.25;
+  }
+  h3 {
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin: 8px 0 4px 0;
+  }
+  p {
+    margin: 0 0 6.5px 0;
+    text-align: justify;
+  }
+  ul {
+    margin: 3px 0 7px 0;
+    padding-left: 17px;
+  }
+  li {
+    margin-bottom: 3.5px;
+    text-align: justify;
+  }
+
+  /* Callout Boxes */
+  .callout {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #1d4ed8;
+    border-radius: 6px;
+    padding: 8px 11px;
+    margin: 8px 0;
+    font-size: 9pt;
+  }
+  .callout.warn {
+    background: #fef2f2;
+    border-color: #fecaca;
+    border-left-color: #dc2626;
+  }
+  .callout.good {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    border-left-color: #15803d;
+  }
+  .callout.amber {
+    background: #fffbeb;
+    border-color: #fde68a;
+    border-left-color: #d97706;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 7px 0 9px 0;
+  }
+  .fbox {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 8.5pt;
+  }
+  .fbox .ftitle {
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 3px;
+  }
+  .math {
+    font-family: "Cambria Math", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 9.1pt;
+    color: #0f172a;
+    background: #fff;
+    padding: 3px 6px;
+    border-radius: 4px;
+    border: 1px dashed #cbd5e1;
+    display: inline-block;
+    margin: 2px 0;
+  }
+
+  /* Figures */
+  .fig-card {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 8px 9px 7px 9px;
+    background: #ffffff;
+    margin: 7px 0 9px 0;
+  }
+  .fig-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+  .fig-cap {
+    margin-top: 5px;
+    font-size: 8.1pt;
+    color: #334155;
+    line-height: 1.42;
+    text-align: justify;
+  }
+  .fig-cap strong {
+    color: #0f172a;
+  }
+
+  /* Two-column compact insights */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 8.9pt;
+  }
+  .card h3 {
+    margin-top: 0;
+    font-size: 9.3pt;
+  }
+
+  /* Compact Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.0pt;
+    margin: 5px 0 4px 0;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 3.2px 5px;
+    text-align: left;
+    line-height: 1.32;
+  }
+  th {
+    background: #0f172a;
+    color: #fff;
+    font-weight: 700;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+
+  code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.1pt;
+    background: #f1f5f9;
+    padding: 1px 4px;
+    border-radius: 3px;
+    color: #0f4c81;
+  }
+  .footer-note {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.5pt;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 4px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1 ==================== -->
+<div class="page">
+  <div class="hero">
+    <div class="hero-badge">NKU-China iGEM 2027 · 生命科学学院 · 干实验（AI for Biology Science）申请技术报告</div>
+    <h1>基于蛋白质语言模型与三维结构先验的 GPCR 理性进化闭环</h1>
+    <p class="subtitle">以南开 2026 iGEM（NemaKlear · GPR2）干实验悬案为基准：ESM-2 零样本进化扫描、三维注意力审计、条件上位性、AlphaFold 3 (35) + Chai-1 三元含配体 (50) 共 85 模型独立验证及 2027 通用设计管线</p>
+    <div class="hero-meta">
+      <span>靶点：<em>A. oligospora</em> GPR2 (<code>G1X9E2</code>, 406 aa) / GPR3 / Gpa1 (<code>P08539</code>) + <code>ascr#18/#3</code></span>
+      <span>实测：ESM-2 + AFv6 + AF3(35) + Chai-1(50)</span>
+    </div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="val">8,120</div>
+      <div class="lbl">GPR2 全长 406×20 单突变<br>ESM-2 650M 零样本扫描</div>
+    </div>
+    <div class="kpi teal">
+      <div class="val">r = 0.981</div>
+      <div class="lbl">AF3 vs Chai-1 三模型收敛<br>(Pos368 p=0.003; 7TM r=0.930)</div>
+    </div>
+    <div class="kpi green">
+      <div class="val">+8.52 nats</div>
+      <div class="lbl">AI V368T 替代 V368R<br>AF3 +12.5 / Chai-1 +8.4 拯救</div>
+    </div>
+    <div class="kpi amber">
+      <div class="val">85 模型</div>
+      <div class="lbl">AF3(35)+Chai-1 三元(50) 实测<br>AI Dbl1 ipTM 0.24 / R189 3.9Å</div>
+    </div>
+  </div>
+
+  <h2>一、研究动机：以生命科学视角直击 2026 iGEM 干实验真实痛点</h2>
+  <p>在准备申请南开大学 iGEM 干实验组期间，我系统研读了 2026 届 <strong>NKU-China（NemaKlear，Team #6303）</strong> 的官方 Wiki 源码（<code>nku26-wiki</code>）与分子建模记录。2026 团队以捕食线虫真菌 <em>Arthrobotrys oligospora</em> 的 G 蛋白偶联受体 <strong>GPR2（Part: <code>BBa_26P7J5V3</code>）</strong> 为双通道生物传感器核心，通过 AutoDock Vina 对 4 个口袋位点（<code>N84 / V110 / W338 / V368</code>）进行了 76 个单点饱和对接与 100 ns 分子动力学（MD）模拟，最终构建了 <code>N84V</code>（偏 <code>ascr#18</code>）与 <code>V368R</code>（偏 <code>ascr#3</code>）突变体质粒。但在深入对照其对接与 MD 原始数据后，我发现了 <strong>4 个极具生物学深度的未解悬案</strong>：</p>
+  <ul>
+    <li><strong>悬案 1（静态对接盲区）</strong>：AutoDock Vina 仅评估刚性口袋内的局部配体打分，无法评估跨膜突变是否破坏 GPCR 膜蛋白折叠与酵母质膜表达，更无法判断配体结合后是否能驱动 TM6 外摆以激活下游酵母 Gα 蛋白（<code>Gpa1</code>）。</li>
+    <li><strong>悬案 2（<code>V368R</code> 的 MD 未解之谜）</strong>：2026 团队在 <code>model-md</code> 中诚实记录，尽管 Vina 预测 <code>V368R</code> 偏向 <code>ascr#3</code>（ΔΔG = +0.587 kcal/mol），但在 3 组 100 ns MD 轨迹中均发生 <code>R368–D70</code> 偏移且未能找到稳定的结构选择性机制。</li>
+    <li><strong>悬案 3（<code>N84V+V110C</code> 非线性反转）</strong>：两个单突变均偏向 <code>ascr#18</code>（ΔΔG = -0.725 与 -0.467 kcal/mol），但组合后反而翻转为偏向 <code>ascr#3</code>（+0.330 kcal/mol），提示传统单点打分忽略了三维口袋网络与上位性（Epistasis）耦合。</li>
+    <li><strong>悬案 4（跨受体 TM6 色氨酸风险）</strong>：2026 团队提出在 GPR2（<code>W338</code>）、GPR3（<code>W306</code>）、GprC（<code>W388</code>）平行改造 TM6 色氨酸，但该位点位于经典 GPCR 激活开关区域，盲目突变极易导致受体失活。</li>
+  </ul>
+
+  <div class="callout good">
+    <strong>核心科学假说</strong>：将<strong>大规模蛋白质语言模型（ESM-2 650M）</strong>蕴含的跨物种进化约束，与 <strong>AlphaFold v6 真实三维空间几何</strong>、<strong>条件上位性计算</strong>及<strong>三元激活态共折叠</strong>深度耦合，可在湿实验合成前精准识别膜蛋白折叠雷区、定量解释 2026 悬案，并沉淀为一套适用于 2027 任意蛋白/酶/受体改造题目的通用 AI4Bio 理性设计闭环。
+  </div>
+
+  <h2>二、计算方法与可复现 AI4Bio 管线设计</h2>
+  <p>全部计算均在本机 NVIDIA RTX 4060（8GB）上基于真实序列与三维结构实测完成（全长扫描耗时 20.2 s，全流程 37.5 s），核心数学定义如下：</p>
+
+  <div class="formula-grid">
+    <div class="fbox">
+      <div class="ftitle">1. 零样本进化适应度（Masked Marginal LLR）</div>
+      <div class="math">LLR(i, a) = log P(x_i = a | x_{-i}) − log P(x_i = wt_i | x_{-i})</div>
+      <div>对 GPR2 全长 406 位点逐一掩码推理，同步计算位点香农熵 <em>H<sub>i</sub></em> 与均值适应度（越负代表进化越严格锁定）。</div>
+    </div>
+    <div class="fbox">
+      <div class="ftitle">2. 对称条件上位性（Conditional PLM Epistasis）</div>
+      <div class="math">E(m₁, m₂) = ½ [ΔLLR(m₂|m₁) + ΔLLR(m₁|m₂)]</div>
+      <div>在单突变背景序列上重新计算第二位点条件 LLR，精确捕捉跨膜螺旋间协同或冲突（如 TM2 <code>D70</code> 与 TM7 <code>V368</code>）。</div>
+    </div>
+    <div class="fbox">
+      <div class="ftitle">3. 零样本多头注意力变构耦合（APC 校正）</div>
+      <div class="math">APC(i,j) = S(i,j) − (S<sub>i·</sub> S<sub>·j</sub>) / S<sub>··</sub></div>
+      <div>提取 ESM-2 末 6 层多头自注意力均值的对称平均乘积校正矩阵，与 AlphaFold 真实 Cα 距离矩阵做 AUROC 独立验证。</div>
+    </div>
+    <div class="fbox">
+      <div class="ftitle">4. 双架构共折叠验证（AF3 35 + Chai-1 三元 50）</div>
+      <div class="math">Complex = GPR2(variant) + Gpa1(α5) + ascr#18 / #3</div>
+      <div>已完成 AF3 Server (35) 与 Colab Pro Chai-1 含配体三元 (50) 共 85 个 <code>.cif</code> 实测，实现三模型独立收敛验证。</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 1 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2 ==================== -->
+<div class="page">
+  <h2>三、核心发现 1：GPR2 全长 8,120 突变进化景观与跨膜结构域约束规律</h2>
+  <p>在 <code>facebook/esm2_t33_650M_UR50D</code> 上完成 GPR2 全长 406 个氨基酸 × 20 种替换的零样本扫描后，将其与官方 AlphaFold DB v6 预测结构（<code>AF-G1X9E2-F1</code>）逐残基对齐，获得了高度一致的进化–结构全景图（<strong>图 1</strong>）。</p>
+
+  <div class="fig-card">
+    <img src="../figures/Fig1_GPR2_Evolutionary_Landscape.png" alt="Figure 1" style="max-height: 94mm; object-fit: contain; margin: 0 auto;" />
+    <div class="fig-cap"><strong>图 1. GPR2 全长 ESM-2 (650M) 零样本进化适应度景观与关键位点替换矩阵。</strong> (A) 全长 406 残基平均突变 LLR（蓝线，越负越保守）与 AlphaFold v6 置信度 pLDDT（橙线）双轨对比，浅蓝带标出 UniProt 注释的 TM1–TM7 跨膜螺旋，灰色区为 120 aa 胞内无序环 ICL3；两者呈极显著相关（Spearman ρ = 0.596, p = 1.8×10⁻⁴⁰）。(B) 2026 项目 10 个核心功能位点的 20 氨基酸零样本 LLR 热图；黑色实框为 2026 重点突变体，蓝色虚框为 AI 推荐的折叠安全替代方案。</div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>生物学解读 1：结构域层级的自然选择梯度</h3>
+      <p>按 UniProt 跨膜拓扑统计均值 LLR，呈现清晰的 GPCR 生物物理层级：<strong>TM6 (-7.12) &gt; TM2 (-6.93) &gt; TM3 (-6.67) &gt; TM5 (-6.02) &gt; TM7 (-5.95)</strong> 承受最强进化纯化选择（平均 pLDDT 84–95）；而胞内第 3 环 <strong>ICL3 (-1.14, pLDDT = 40.5)</strong> 与 N 端区 <strong>(-1.19)</strong> 高度可塑。这证实 ESM-2 在完全未见三维坐标的情况下，准确捕捉了七次跨膜螺旋束的折叠与信号传导骨架。</p>
+    </div>
+    <div class="card">
+      <h3>生物学解读 2：识别 4 个“零熵进化锁定”核心位点</h3>
+      <p>热图明确区分了“不可触碰骨架”与“可塑性改造窗口”：<code>D70</code>（TM2，均值 -12.25，H=0.01）、<code>W338</code>（TM6，-10.98，H=0.02）、<code>R189</code>（TM5，-9.67，H=0.02）与 <code>R345</code>（TM6，-8.47，H=0.08）近乎绝对保守——这精准解释了为何 <code>R189</code> 在 2026 MD 中维持 100% 盐桥锚定；而胞外环 <code>N84</code>（-0.93，H=2.67）与 <code>D89</code>（-1.13，H=2.54）极具突变容忍度。</p>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>关键位点</th><th>拓扑区域</th><th>ESM-2 均值 LLR</th><th>位点熵 H</th><th>AF pLDDT</th><th>10 Å 邻居数</th><th>生物学功能与工程设计边界</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>D70</strong></td><td>TM2 核心</td><td><strong>-12.25</strong></td><td>0.01</td><td>95.75</td><td>25</td><td>全受体最保守残基（类 Class A D2.50 激活核心），严禁直接或邻近电荷破坏</td></tr>
+      <tr><td><strong>W338</strong></td><td>TM6 核心</td><td><strong>-10.98</strong></td><td>0.02</td><td>89.94</td><td>14</td><td>真菌 GPCR 保守 TM6 激活开关色氨酸，最优突变 W338Y 仍高达 -6.50</td></tr>
+      <tr><td><strong>R189</strong></td><td>TM5 胞外端</td><td><strong>-9.67</strong></td><td>0.02</td><td>93.88</td><td>18</td><td>2026 MD 100% 持久盐桥锚定 ascr#18 羧酸根，高度保守不可替换</td></tr>
+      <tr><td><strong>V110</strong></td><td>TM3 口袋</td><td>-8.00</td><td>0.33</td><td>93.81</td><td>17</td><td>保守疏水正构核心；2026 V110C (-7.08) 风险高，仅保守替换 V110I (-2.86) 相对安全</td></tr>
+      <tr><td><strong>K364</strong></td><td>TM7 口袋</td><td>-7.99</td><td>0.67</td><td>93.50</td><td>17</td><td>严格正电荷保守，唯独 K364R (-0.71) 高度耐受</td></tr>
+      <tr><td><strong>V368</strong></td><td>TM7 核心</td><td>-5.89</td><td>1.64</td><td>94.94</td><td>24</td><td>高度埋藏疏水核；引入正电 V368R (-9.82) 极危险，极性不带电 V368T (-1.30) 安全</td></tr>
+      <tr><td><strong>N84</strong></td><td>ECL1 门控</td><td><strong>-0.93</strong></td><td><strong>2.67</strong></td><td>90.56</td><td>18</td><td>高熵胞外门控区，N84V (+0.09) 与 N84L (+0.90) 均优于野生型进化适应度</td></tr>
+    </tbody>
+  </table>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 2 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3 ==================== -->
+<div class="page">
+  <h2>四、核心发现 2：2026 对接候选帕累托审计与跨受体 TM6 激活开关解析</h2>
+  <p>将南开 2026 官方发布的 AutoDock Vina 选择性指标（ΔΔG = ΔG<sub>18</sub> − ΔG<sub>3</sub>）与我们的 ESM-2 零样本进化适应度 LLR 联合映射至二维帕累托空间（<strong>图 2A</strong>），并同步扫描同源受体 <strong>GPR3（<code>G1XJN1</code>, 401 aa）</strong> 的 TM6 对齐窗口（<strong>图 2B</strong>），得出了可直接指导湿实验决策的定量结论。</p>
+
+  <div class="fig-card">
+    <img src="../figures/Fig2_2026_Benchmark_and_TM6_Conservation.png" alt="Figure 2" />
+    <div class="fig-cap"><strong>图 2. NKU-China 2026 对接候选的二维帕累托审计与跨受体 TM6 保守性验证。</strong> (A) 横轴为 2026 官方 Vina 选择性偏移 ΔΔG（负值偏 ascr#18，正值偏 ascr#3），纵轴为 ESM-2 折叠适应度 LLR；绿色区域为折叠安全区（LLR &gt; -2.5），红色区域为高折叠风险区（LLR &lt; -5.0）。(B) GPR2（A333–R345）与 GPR3（A301–M313）TM6 对齐保守性对比（21 aa 窗口 Spearman ρ = 0.716, p = 2.65×10⁻⁴），红色条带标出保守激活铰链 Y-x₃-W-x₂-P-T，绿色条带标出高容忍调控位点 C340，黄色条带标出受体分化位点 R345/M313。</div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>1. 帕累托审计：为什么 N84V 成功而 V368R 存隐忧？</h3>
+      <ul>
+        <li><strong><code>N84V</code>（Ch-18 通道）是真正的帕累托最优解</strong>：兼具最强 <code>ascr#18</code> 选择性（ΔΔG = -0.725 kcal/mol）与<strong>正向进化适应度（LLR = +0.086）</strong>，与 2026 MD 观察到的 100% <code>R189</code> 稳定锚定完美吻合，建议在湿实验与 2027 迭代中作为核心骨架保留。</li>
+        <li><strong><code>V368R</code>（Ch-3 通道）存在严重隐性折叠代价</strong>：尽管 Vina 给出 +0.587 kcal/mol 偏移，但 ESM-2 给出了全场最严厉的 <strong>-9.824 nats</strong> 惩罚（对应约 18,000 倍进化概率下降），同时 <code>V110C</code>（-7.08）和 <code>V110M</code>（-4.97）均落入高风险区。</li>
+        <li><strong>AI 拯救方案 <code>V368T</code>（与 <code>V368S</code>）</strong>：在 368 位引入体积小且不带净电荷的极性苏氨酸 <code>V368T</code>（LLR = <strong>-1.301</strong>），既保留与 <code>ascr#3</code> 极性基团形成氢键的潜能，又避免了正电荷埋藏惩罚，进化适应度净提升 <strong>+8.52 nats（~5,000 倍似然增益）</strong>。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>2. 跨受体 TM6 验证：发现真菌 GPCR 的 W-x-x-P 激活铰链</h3>
+      <ul>
+        <li>2026 Wiki 提出平行改造 <code>GPR2 W338</code> 与 <code>GPR3 W306</code>。我们的双受体扫描发现两段 TM6 保守性高度一致（<strong>ρ = 0.716, p = 2.65×10⁻⁴</strong>），共同构成高度保守的四残基铰链基序：<strong><code>Y334 (-11.1) – W338 (-11.0) – P341 (-8.9) – T342 (-9.6)</code></strong>。</li>
+        <li>从分子生物学机制看，这与经典 Class A GPCR 中驱动 TM6 弯折激活的 <strong><code>CWxP</code> 切换开关</strong>高度对应（GPR2 为 <code>W338-A-C-P341</code>，GPR3 为 <code>W306-A-I-P309</code>），因此<strong>不建议直接突变 <code>W338</code></strong>。</li>
+        <li><strong>AI 发现两个高价值替代靶点</strong>：① 紧邻 <code>W338</code> 仅隔 2 位、正处于基序内部的高可塑位点 <strong><code>C340</code>（<code>C340V LLR = +3.03</code>）</strong>，可在不破坏 <code>W-P</code> 开关的前提下微调 TM6 构象；② 胞外侧出口 <strong><code>GPR2 R345 (-8.47)</code> vs <code>GPR3 M313 (+0.18)</code></strong>，呈现截然相反的进化约束，极可能是决定两种真菌受体底物谱差异的关键分化位点！</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 3 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4 ==================== -->
+<div class="page">
+  <h2>五、核心发现 3：三维埋藏、零样本注意力与上位性解剖 2026 两大机制悬案</h2>
+  <p>为避免蛋白质语言模型沦为“黑盒打分器”，我将 ESM-2 内部注意力耦合矩阵与条件上位性定量映射到 AlphaFold v6 真实三维坐标（Ångström 级重原子最近距离与 10 Å 埋藏邻居数），从结构生物物理底层彻底解开了 2026 留下的两道机制难题（<strong>图 3</strong>）。</p>
+
+  <div class="fig-card">
+    <img src="../figures/Fig3_3D_Geometry_Attention_and_Epistasis.png" alt="Figure 3" />
+    <div class="fig-cap"><strong>图 3. 三维空间几何、零样本注意力接触验证与双突变条件上位性分析。</strong> (A) 全长 406 残基 3D 埋藏度（10 Å 邻居数）与 ESM-2 进化约束散点图（Spearman ρ = 0.572, p = 1.4×10⁻³⁶），突出高埋藏核心 D70 (25) / V368 (24) 与胞外门控 N84 的本质差异。(B) 双三角接触图：上三角为 AlphaFold 3D 真实距离（&lt;10 Å），下三角为 ESM-2 零样本 APC 注意力图，长程接触（|i-j| ≥ 12, Cα &lt; 8 Å）预测 AUROC = 0.749。(C) 关键双突变体的条件联合 LLR 与对称上位性（Epi）对比，D70E+V368R 显示出全场最强的正向 TM2–TM7 耦合（+0.33），而 AI 筛选组合均位于安全区。</div>
+  </div>
+
+  <div class="callout warn">
+    <strong>悬案破译 1｜三维距离 + 条件上位性双重锁定 <code>V368R</code> 冲突机制</strong>：
+    AlphaFold 3D 测量表明，<code>V368</code>（24 个 10 Å 邻居，TM7 疏水核深处）与同螺旋正电荷残基 <strong><code>K364</code> 重原子最近距离仅 3.08 Å</strong>，与全蛋白最保守的 TM2 激活核心 <strong><code>D70</code>（25 邻居，LLR = -12.25）仅 6.27 Å</strong>。更令人震撼的是，在全部 17 组 ESM-2 条件上位性测试中，<strong><code>D70E + V368R</code> 给出了全场峰值上位性（+0.334 nats，高于其他远距配对一个数量级）</strong>。这证明在自然界跨膜折叠规律中，368 位引入正电精氨酸会同时诱发与 <code>K364</code> 的同电荷排斥及与不变核心 <code>D70</code> 的强静电拉扯——从第一性原理完美解释了 2026 MD 中观测到的 <code>R368–D70</code> 构象漂移。
+  </div>
+
+  <div class="callout">
+    <strong>悬案破译 2｜<code>N84V</code>“胞外门控” vs <code>V110–R189–W338</code>“深口袋三联体”与双突变反转</strong>：
+    真实 3D 几何显示，<code>V110</code>、<code>R189</code>、<code>W338</code> 三者在空间紧密咬合，构成深埋的正构结合三联体（<code>R189–W338</code> <strong>2.84 Å</strong>、<code>V110–R189</code> <strong>3.10 Å</strong>、<code>V110–W338</code> <strong>4.34 Å</strong>）；而 <code>N84</code> 距该三联体长达 <strong>20.9–28.7 Å</strong>，反而紧贴胞外入口盖区的 <code>D89</code>（<strong>3.58 Å</strong>）与 WT 接触位点 <code>R11</code>（<strong>6.10 Å</strong>）。因此：
+    <br>• <code>N84V</code> 是典型的<strong>胞外前庭门控（Vestibular Gate）改造</strong>，通过重塑入口疏水盖远程引导长链 <code>ascr#18</code> 落入完整的 <code>R189–W338</code> 三联体；
+    <br>• <code>N84V + V110C</code> 序列上位性接近零（+0.017），说明 2026 的选择性反转源自 <code>V110C</code>（LLR = -7.08）直接破坏 3.1 Å 贴合的 <code>R189–W338</code> 三联体引发的<strong>配体介导三维构象冲突</strong>。据此我们绕开保守核心，筛选出 <strong><code>N84V + I369L</code>（Joint LLR = +2.07）</strong>、<strong><code>N84V + S365C</code>（+0.61）</strong> 与 <strong><code>N84V + V368T</code>（-1.29）</strong> 等折叠安全、低冲突组合。
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 4 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5 ==================== -->
+<div class="page">
+  <h2 style="margin:6px 0 5px 0;">六、核心发现 4：AlphaFold 3 (Server) 7 变体 × 5 模型独立共折叠与 ipTM 解析</h2>
+  <p style="margin-bottom:4px; font-size:8.7pt;">为对 ESM-2 零样本进化预测与上位性结论进行<strong>完全独立的第三模型结构验证</strong>，我将 7 组关键变体（<code>WT</code>、2026 基准 <code>N84V / V368R / N84V+V110C</code> 及 AI 推荐的 <code>V368T / N84V+I369L / N84V+S365C</code>）与酵母 <code>Gpa1</code> α5 螺旋（25 aa）批量提交至 <strong>AlphaFold Server (AF3)</strong>，完整解析全部 <strong>35 个 <code>.cif</code> 复合物</strong>与置信度文件（<code>summary_confidences.json</code>），定量结果如<strong>图 5</strong>与下表所示。</p>
+
+  <div class="fig-card" style="padding:6px 7px 5px 7px; margin:4px 0 6px 0;">
+    <img src="../figures/Fig5_AlphaFold3_Cofold_Validation.png" alt="Figure 5" style="max-height: 64mm; object-fit: contain; margin: 0 auto;" />
+    <div class="fig-cap" style="font-size:7.65pt; margin-top:4px; line-height:1.35;"><strong>图 5. AlphaFold Server (AF3) 7 变体 × 5 模型共折叠独立验证与几何审计。</strong> (A) ESM-2 LLR 与 AF3 7TM 跨膜束 pLDDT 呈极显著正相关（Pearson r = 0.914, p = 0.0040；Pos368 r = 0.981, p = 1.0×10⁻⁴）。(B) Pos368 局部 pLDDT（柱+5 模型点）与正构口袋 R189–W338 Cα 距离（橙线）：V368R 致局部 pLDDT 崩塌至 74.4 且口袋撕裂至 11.38 Å，AI V368T 完整拯救回 86.9 / 8.90 Å。(C) Apo 态 ipTM 与 TM3(128)–TM6(327) 胞内开口二维对比，明确区分 AI N84V+I369L 真实胞内对接与 V368R 胞外假象。</div>
+  </div>
+
+  <table style="font-size:7.45pt; margin:4px 0 5px 0;">
+    <thead>
+      <tr>
+        <th>变体（×5 模型）</th><th>LLR</th><th>Top-1 ipTM (均值±SD)</th><th>pTM / pTM<sub>A</sub></th><th>7TM pLDDT</th><th>Pos368</th><th>TM3–6 (Å)</th><th>R189–W338</th><th>AF3 结构与激活机制诊断</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>WT</strong> (对照)</td><td>0.00</td><td>0.14 (0.132±0.013)</td><td>0.612/0.636</td><td>84.85</td><td>87.99</td><td>10.98</td><td>8.76 Å</td><td>稳定跨膜束基线，无配体 Apo 态低基础偶联</td></tr>
+      <tr><td><strong>N84V</strong> (26 Ch-18)</td><td>+0.09</td><td>0.16 (0.132±0.018)</td><td>0.604/0.634</td><td>83.87</td><td>86.71</td><td>11.28</td><td>8.80 Å</td><td>7TM 与正构三联体完好，验证为帕累托稳健骨架</td></tr>
+      <tr style="background:#fef2f2;"><td><strong>V368R</strong> (26 Ch-3)</td><td><strong>-9.82</strong></td><td>0.19* (0.162±0.027)</td><td>0.590/0.614</td><td><strong>80.63</strong></td><td><strong>74.35</strong></td><td><strong>10.49</strong></td><td><strong>11.38 Å</strong></td><td>TM7 崩塌(-13.6)、口袋撕裂，Gpa1 误插胞外 W338 假象</td></tr>
+      <tr style="background:#fef2f2;"><td><strong>N84V+V110C</strong></td><td><strong>-6.97</strong></td><td><strong>0.13</strong> (0.126±0.005)</td><td><strong>0.580/0.604</strong></td><td><strong>79.86</strong></td><td>79.25</td><td>10.99</td><td>8.75 Å</td><td>全场最低 7TM 折叠置信度与 ipTM，证实 V110C 破坏核心</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI V368T</strong> (拯救)</td><td>-1.30</td><td>0.15 (max <strong>0.19</strong>)</td><td>0.600/0.626</td><td><strong>84.59</strong></td><td><strong>86.87</strong></td><td>11.66</td><td>8.90 Å</td><td>Pos368 +12.5 完整拯救，K364–T368 2.82 Å 氢键无排斥</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI N84V+I369L</strong></td><td><strong>+2.07</strong></td><td><strong>0.24</strong> (0.164±0.049)</td><td>0.604/0.630</td><td><strong>86.12</strong></td><td><strong>89.21</strong></td><td><strong>12.19</strong></td><td>8.58 Å</td><td>全指标 #1：7TM 超越 WT，最大胞内开口，2/5 真实 IC 对接</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI N84V+S365C</strong></td><td>+0.61</td><td>0.17 (0.138±0.024)</td><td>0.604/0.626</td><td>83.63</td><td>86.21</td><td>11.65</td><td>8.70 Å</td><td>安全双突候选，完全避免 N84V+V110C 折叠塌陷</td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-col" style="margin-top:4px; gap:8px;">
+    <div class="card" style="padding:6px 9px; font-size:8.2pt; line-height:1.38;">
+      <h3 style="font-size:8.8pt; margin-bottom:3px;">核心突破 1：AF3 独立确证 ESM-2 排雷与 AI 拯救</h3>
+      <ul style="margin:2px 0 0 0; padding-left:15px;">
+        <li style="margin-bottom:2.5px;"><strong>极高跨模型一致性</strong>：无监督 ESM-2 LLR 与独立 AF3 扩散结构强相关——7TM 均值 pLDDT <strong>r = 0.914 (p = 0.0040)</strong>，Pos368 局部 pLDDT <strong>r = 0.981 (p = 1.0×10⁻⁴)</strong>，TM3–TM6 胞内开口 <strong>r = 0.804 (p = 0.029)</strong>。</li>
+        <li style="margin-bottom:0;"><strong>复现 <code>V368R</code> 崩塌与 <code>V368T</code> 拯救</strong>：<code>V368R</code> 致 TM7 局部 pLDDT 暴跌 13.6 分、<code>K364–R368</code> 斥远至 3.38 Å，正构口袋 <code>R189–W338</code> 撕裂至 <strong>11.38–11.55 Å</strong>；<strong><code>AI V368T</code></strong> 将 pLDDT 恢复至 <strong>86.87</strong>，与 <code>K364</code> 形成 <strong>2.82 Å</strong> 稳定氢键，口袋保持 8.90 Å 完好。</li>
+      </ul>
+    </div>
+    <div class="card" style="padding:6px 9px; font-size:8.2pt; line-height:1.38;">
+      <h3 style="font-size:8.8pt; margin-bottom:3px;">核心突破 2：超越“唯 ipTM 论”——识破假象与 Apo 边界</h3>
+      <ul style="margin:2px 0 0 0; padding-left:15px;">
+        <li style="margin-bottom:2.5px;"><strong>识破 <code>V368R</code>“假高 ipTM”陷阱</strong>：表面 <code>ipTM = 0.19</code> 实为非生理假象——模型 0–2 中 Gpa1 α5 误插入被撕裂的<strong>胞外 W338 口袋（13.3 Å，原子距 2.84 Å）</strong>且胞内腔缩窄至 10.49 Å；相反 <strong><code>AI N84V+I369L</code></strong> 以 <code>ipTM = 0.24</code>、<code>Rank = 0.46</code> 与 <code>12.19 Å</code> 开口实现真实胞内对接（13.2 Å）。</li>
+        <li style="margin-bottom:0;"><strong>Apo 态低基线 <code>ipTM</code> 的科学诚实</strong>：无配体跨界复合物 <code>ipTM</code> 为 0.13–0.24（PAE 17–21 Å），源于缺激动剂、真菌/酵母跨界无共进化 MSA 及 120 aa 无序 ICL3（30%），符合无激动剂低本底泄漏规律，凸显下一步 Chai-1/Boltz-1 含配体三元验证的价值。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 5 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 6 ==================== -->
+<div class="page">
+  <h2 style="margin:5px 0 4px 0;">七、核心发现 5：Chai-1 三元含配体共折叠（50 模型）与三模型独立收敛验证</h2>
+  <p style="margin-bottom:4px; font-size:8.55pt;">为进一步补齐配体结合态（Holo）三元复合物，我们在 Google Colab Pro GPU 上运行了 <strong>Chai-1（MMseqs2 MSA + ESM 嵌入）</strong>，对 5 个核心变体 × 2 种蛔甙配体（<code>ascr#18 / ascr#3</code> SMILES）+ 酵母 <code>Gpa1 α5</code> 完成全部 <strong>10 组 × 5 模型 = 50 个三元 <code>.cif</code> 结构</strong>解析，实现 <strong>ESM-2 / AlphaFold 3 / Chai-1 三架构独立交叉验证（图 6）</strong>。</p>
+
+  <div class="fig-card" style="padding:5px 7px 4px 7px; margin:3px 0 5px 0;">
+    <img src="../figures/Fig6_Chai1_Ternary_and_3Model_Convergence.png" alt="Figure 6" style="max-height: 60mm; object-fit: contain; margin: 0 auto;" />
+    <div class="fig-cap" style="font-size:7.5pt; margin-top:3px; line-height:1.33;"><strong>图 6. Chai-1 三元含配体共折叠（50 模型）与 ESM-2 / AF3 / Chai-1 三模型独立收敛审计。</strong> (A) AF3 与 Chai-1 (MMseqs2) 的 Pos368 局部 pLDDT 高度一致（r = 0.981, p = 0.0030；7TM 束 r = 0.930, p = 0.022；ESM-2 vs Chai-1 r = 0.957, p = 0.011），独立锁死 V368R 崩塌与 AI V368T 拯救。(B) 5×2 配对矩阵的 Pos368 pLDDT 柱图与配体距 R189 最近重原子距离（橙点）：V368R+ascr#3 既崩塌（82.2）又排斥配体（13.2 Å），AI V368T+ascr#3（4.79 Å）与 AI Dbl1+ascr#18（3.94 Å）顺利进入正构锚定区。(C) 10 组 Gpa1 ipTM 与 Ligand ipTM 对比及数据完整性审计，显式隔离回退至单序列模式的 WT+ascr#18*。</div>
+  </div>
+
+  <table style="font-size:7.15pt; margin:3px 0 4px 0;">
+    <thead>
+      <tr>
+        <th>三元复合物（×5 模型）</th><th>MSA 模式</th><th>Top Gpa1 ipTM</th><th>Top Lig ipTM</th><th>pTM<sub>GPR2</sub></th><th>7TM pLDDT</th><th>Pos368</th><th>Lig–R189 最短</th><th>IC 对接</th><th>Chai-1 机制与质控诊断</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:#f1f5f9;"><td><strong>WT + ascr#18*</strong></td><td>ESM-only*</td><td>0.570*</td><td>0.123</td><td>0.761</td><td>90.46</td><td>93.08</td><td>45.43 Å</td><td>5/5</td><td>*MSA 瞬时回退单序列，通用 GPCR 先验拉高 ipTM（已隔离）</td></tr>
+      <tr><td><strong>WT + ascr#3</strong></td><td>MMseqs2</td><td>0.188</td><td>0.124</td><td>0.729</td><td>88.00</td><td>90.57</td><td>5.20 Å</td><td>1/5</td><td>MMseqs2 基线：跨界 Gpa1 ipTM 与 AF3 吻合</td></tr>
+      <tr><td><strong>N84V + ascr#18</strong></td><td>MMseqs2</td><td><strong>0.213</strong></td><td><strong>0.134</strong></td><td>0.722</td><td>87.75</td><td>90.63</td><td>6.22 Å</td><td><strong>3/5</strong></td><td>3/5 模型实现真实胞内腔对接，最高配体 ipTM</td></tr>
+      <tr><td><strong>N84V + ascr#3</strong></td><td>MMseqs2</td><td><strong>0.215</strong></td><td>0.121</td><td>0.722</td><td>87.75</td><td>90.53</td><td>7.39 Å</td><td>1/5</td><td>7TM 稳健，胞内对接频率低于 ascr#18</td></tr>
+      <tr style="background:#fef2f2;"><td><strong>V368R + ascr#18</strong></td><td>MMseqs2</td><td>0.179</td><td>0.132</td><td><strong>0.717</strong></td><td><strong>87.04</strong></td><td><strong>82.55</strong></td><td>4.86 Å</td><td><strong>0/5</strong></td><td>TM7 局部 pLDDT 暴跌 -8.0，0/5 胞内对接</td></tr>
+      <tr style="background:#fef2f2;"><td><strong>V368R + ascr#3</strong></td><td>MMseqs2</td><td>0.184</td><td>0.117</td><td><strong>0.717</strong></td><td><strong>86.68</strong></td><td><strong>82.18</strong></td><td><strong>13.19 Å</strong></td><td>1/5</td><td>全场最低 7TM/Pos368，目标配体 ascr#3 被排斥于 R189 外</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI V368T + ascr#18</strong></td><td>MMseqs2</td><td>0.179</td><td><strong>0.134</strong></td><td>0.727</td><td><strong>88.35</strong></td><td><strong>90.70</strong></td><td>5.72 Å</td><td>1/5</td><td>全场最高 7TM pLDDT，K364–T368 紧致 3.02 Å</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI V368T + ascr#3</strong></td><td>MMseqs2</td><td>0.195</td><td>0.123</td><td>0.729</td><td><strong>88.30</strong></td><td><strong>90.88</strong></td><td><strong>4.79 Å</strong></td><td>1/5</td><td>Pos368 +8.7 完整拯救（全场最高），ascr#3 顺利贴近 R189</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI Dbl1 + ascr#18</strong></td><td>MMseqs2</td><td>0.155</td><td>0.131</td><td><strong>0.730</strong></td><td>88.22</td><td>90.49</td><td><strong>3.94 Å</strong></td><td>1/5</td><td>全场最近 R189 锚定接触（3.94 Å，W338 7.95 Å）</td></tr>
+      <tr style="background:#f0fdf4;"><td><strong>AI Dbl1 + ascr#3</strong></td><td>MMseqs2</td><td>0.197</td><td>0.116</td><td><strong>0.732</strong></td><td>88.10</td><td>90.41</td><td>5.96 Å</td><td>1/5</td><td>全场最高受体整体 pTM（0.732），稳健无坍塌</td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-col" style="margin-top:3px; gap:8px;">
+    <div class="card" style="padding:5.5px 8.5px; font-size:8.05pt; line-height:1.35;">
+      <h3 style="font-size:8.6pt; margin-bottom:2.5px;">三模型独立收敛：铁证坐实 V368R 排雷与 AI 设计</h3>
+      <ul style="margin:2px 0 0 0; padding-left:15px;">
+        <li style="margin-bottom:2px;"><strong>三大独立 AI 架构完全一致</strong>：纯序列语言模型 <strong>ESM-2</strong>、Apo 扩散模型 <strong>AF3（35 模型）</strong>与含配体三元模型 <strong>Chai-1（45 MMseqs2 模型）</strong>高度收敛——AF3 与 Chai-1 的 Pos368 pLDDT 达 <strong>r = 0.981（p = 0.0030）</strong>、7TM 束达 <strong>r = 0.930（p = 0.022）</strong>。</li>
+        <li style="margin-bottom:0;"><strong>目标配体结合对比</strong>：<code>V368R+ascr#3</code> 不仅局部崩塌至 82.2，且 5 个模型中 <code>ascr#3</code> 全程被排斥在 <code>R189</code> 13.2 Å 以外；而 <strong><code>AI V368T+ascr#3</code></strong> 救回全场最高 Pos368（90.88）并拉近 <code>ascr#3–R189</code> 至 <strong>4.79 Å</strong>；<strong><code>AI N84V+I369L+ascr#18</code></strong> 更创下全场最近 <strong>3.94 Å</strong> 盐桥接触！</li>
+      </ul>
+    </div>
+    <div class="card" style="padding:5.5px 8.5px; font-size:8.05pt; line-height:1.35;">
+      <h3 style="font-size:8.6pt; margin-bottom:2.5px;">数据诚信审计：主动隔离混杂因子与模型边界</h3>
+      <ul style="margin:2px 0 0 0; padding-left:15px;">
+        <li style="margin-bottom:2px;"><strong>拒绝“盲目比数”——捕获 MSA 混杂因子</strong>：核查原始 <code>msas/</code> 发现首组 <code>WT_ascr18</code> 因公共 MSA 瞬时超时回退至单序列模式（0 MSA），靠通用 Class-A GPCR 先验拉高至 <code>ipTM = 0.57</code>（5/5 胞内对接）；而其余 9 组跨界 <code>MMseqs2</code> 运行因缺真菌–酵母配对共进化，<code>Gpa1 ipTM</code> 落于 0.16–0.22（与 AF3 严丝合缝）。我们将其显式隔离，绝不做跨条件误导对比。</li>
+        <li style="margin-bottom:0;"><strong>无约束糖脂共折叠局限</strong>：柔性非经典蛔甙在无口袋约束时 <code>Lig_ipTM</code> 仅 0.12–0.13 且常漂向 120 aa 无序 ICL3，明确了下一步需引入 <strong>Chai-1 口袋约束（R189/W338 restraints）或 Boltz-2 亲和力头</strong> 的工程路线。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 6 页 / 共 7 页</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 7 ==================== -->
+<div class="page">
+  <h2>八、面向 2027 的通用 AI4Bio 管线、湿实验优先级与科学边界声明</h2>
+  <p>干实验的终极价值在于<strong>可迁移的方法论</strong>与<strong>可执行的湿实验建议</strong>。我将上述“进化过滤 → 三维审计 → 条件上位性 → AF3 + Chai-1 双架构共折叠验证”全链路沉淀为一套 5 步标准化的 AI4Bio 蛋白理性工程管线（<strong>图 4A</strong>），并融合 ESM-2 与 <strong>85 个实测共折叠结构（AF3 35 + Chai-1 50）</strong>产出可直接对接南开酵母底盘（<code>CEN.PK2-1C</code> / <code>BBa_26P7J5V3</code>）的候选优先级表（<strong>图 4B</strong>）。</p>
+
+  <div class="fig-card">
+    <img src="../figures/Fig4_Pipeline_and_WetLab_Prioritization.png" alt="Figure 4" />
+    <div class="fig-cap"><strong>图 4. 可迁移至 2027 任意蛋白/受体项目的 AI4Bio 理性设计管线与湿实验优先级清单。</strong> (A) 从序列进化过滤、三维与跨受体保守性审计、条件上位性筛查到双架构共折叠验证（已完成 AF3 35 模型 + Chai-1 三元 50 模型 = 85 结构，r = 0.981 三模型收敛），最终闭环反馈至湿实验 DBTL，预计可压缩 70% 以上低效突变体构建负担。(B) 融合 ESM-2、AF3 与 Chai-1 实测指标给出的 GPR2 改造优先级表，明确区分保留骨架、优先验证新候选与高风险预警。</div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>一、科学诚实与方法边界声明（致敬 2026 严谨传统）</h3>
+      <ul>
+        <li><strong>绝不盲信单一打分</strong>：本项目两次主动“证伪”表面高分——在 AF3 中揭露 <code>V368R</code> 表面 <code>ipTM = 0.19</code> 实为胞外 W338 误对接假象；在 Chai-1 中主动检出并隔离 <code>WT_ascr18</code> 的单序列 MSA 混杂因子。<strong>多模型交叉验证 + 原子级几何质控</strong>是干实验防踩坑的生命线。</li>
+        <li><strong>从无约束共折叠到定向约束与湿实验闭环</strong>：无约束 Chai-1 揭示柔性蛔甙易漂向无序 ICL3（<code>Lig_ipTM</code> 0.12–0.13）；进队后可立即结合 <strong>Chai-1 口袋距离约束 / Boltz-2 亲和力头 + 酵母剂量–响应曲线</strong>，实现真正的干湿闭环定量优化。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>二、向 2027 新项目的无缝迁移与个人定位</h3>
+      <ul>
+        <li><strong>2027 跨赛道通用性</strong>：无论 2027 年南开 iGEM 选题聚焦生物传感器受体、工业/降解酶催化改造、还是纳米抗体/结合蛋白设计，本管线只需替换输入 FASTA 与配体 SMILES，<strong>10 分钟内</strong>即可产出全长进化安全图谱、3D 埋藏与上位性风险报告、AF3/Chai-1 双模型质检与湿实验优先级。</li>
+        <li><strong>生科院干实验的桥梁价值</strong>：作为生命科学学院学生，我既能读懂跨膜拓扑、盐桥、变构门控、CRISPR 同源臂与酵母底盘表达痛点，也能熟练运用 PyTorch + 生物大模型将开放生物学问题转化为可量化、可复现、敢于证伪假象的计算流水线。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout amber" style="margin-top:8px;">
+    <strong>全流程代码与数据可复现清单（均已实测通过，含 AF3 35 + Chai-1 50 共 85 个 <code>.cif</code> 结构，面试可现场演示）</strong>：
+    <code>01_esm2_gpr2_evolutionary_scan.py</code>（ESM-2 650M 扫描 + 注意力 + 上位性 + GPR3）｜
+    <code>01b_afdb_3d_geometry.py</code>（AlphaFold v6 3D 解析）｜
+    <code>02_cofold_prep_and_analyzer.py</code> &amp; <code>02b_chai1_ternary_analyzer.py</code>（85 个 AF3/Chai-1 <code>.cif</code> 与三模型收敛解析）｜
+    <code>03_generate_publication_figures.py</code>（全套 6 张 300-DPI 图表复现脚本）。
+  </div>
+
+  <div class="footer-note">
+    <span>NemaKlear-AI4Bio · 生命科学学院干实验申请报告</span>
+    <span>第 7 页 / 共 7 页</span>
+  </div>
+</div>
+
+</body>
+</html>
